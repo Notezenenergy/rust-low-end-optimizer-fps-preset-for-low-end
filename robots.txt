@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://notezenenergy.github.io/rust-low-end-optimizer-fps-preset-for-low-end/sitemap.xml
